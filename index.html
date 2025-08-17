@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>VinilsAi - Chatbot</title>
+  <style>
+    body { font-family: Arial; text-align: center; padding: 30px; }
+    #chatbox { width: 90%; max-width: 500px; height: 400px; border: 1px solid #333; margin: auto; padding: 10px; overflow-y: auto; }
+    input { width: 80%; padding: 10px; }
+    button { padding: 10px; }
+  </style>
+</head>
+<body>
+  <h1>🤖 Welcome to VinilsAi</h1>
+  <div id="chatbox"></div>
+  <input type="text" id="userInput" placeholder="Type here..." />
+  <button onclick="sendMessage()">Send</button>
+
+  <script>
+    function sendMessage() {
+      let input = document.getElementById("userInput").value;
+      let box = document.getElementById("chatbox");
+      box.innerHTML += "<p><b>You:</b> " + input + "</p>";
+      // Fake AI reply (offline, just demo)
+      box.innerHTML += "<p><b>VinilsAi:</b> I’m a demo chatbot! 🚀</p>";
+      document.getElementById("userInput").value = "";
+      box.scrollTop = box.scrollHeight;
+    }
+  </script>
+</body>
+</html>
